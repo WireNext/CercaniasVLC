@@ -224,19 +224,14 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0195R3  ,R3  ,La Garriga                              -Vic                                     ,3,E54A3C,FFFFFF                                    
 51T0196R3  ,R3  ,La Garriga                              -Ripoll                                  ,3,E54A3C,FFFFFF                                    
 51T0197R3  ,R3  ,La Garriga                              -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
-51T0198R3  ,R3  ,Centelles                               -Vic                                     ,3,E54A3C,FFFFFF                                    
 51T0199R3  ,R3  ,Centelles                               -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
 51T0200R3  ,R3  ,Vic                                     -La Garriga                              ,3,E54A3C,FFFFFF                                    
-51T0201R3  ,R3  ,Vic                                     -Centelles                               ,3,E54A3C,FFFFFF                                    
 51T0202R3  ,R3  ,Vic                                     -Puigcerdà                               ,3,E54A3C,FFFFFF                                    
-51T0203R3  ,R3  ,Vic                                     -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
 51T0204R3  ,R3  ,Vic                                     -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
 51T0205R3  ,R3  ,Ripoll                                  -La Garriga                              ,3,E54A3C,FFFFFF                                    
 51T0206R3  ,R3  ,Ripoll                                  -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0207R3  ,R3  ,Planoles                                -La Molina                               ,3,E54A3C,FFFFFF                                    
 51T0208R3  ,R3  ,Planoles                                -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
 51T0209R3  ,R3  ,La Molina                               -Planoles                                ,3,E54A3C,FFFFFF                                    
-51T0210R3  ,R3  ,Puigcerdà                               -Vic                                     ,3,E54A3C,FFFFFF                                    
 51T0211R3  ,R3  ,La Tor de Querol-Enveig                 -Vic                                     ,3,E54A3C,FFFFFF                                    
 51T0212R3  ,R3  ,La Tor de Querol-Enveig                 -Ripoll                                  ,3,E54A3C,FFFFFF                                    
 51T0213R13 ,R13 ,Lleida                                  -La Plana-Picamoixons                    ,3,146520,FFFFFF                                    
