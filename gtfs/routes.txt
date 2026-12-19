@@ -79,6 +79,7 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 30T0007C4  ,C4  ,Santa Justa                             -Santa Justa                             ,2,8E2182,FFFFFF                                    
 30T0009C5  ,C5  ,Jardines de Hercules                    -Benacazon                               ,2,073588,FFFFFF                                    
 30T0010C5  ,C5  ,Benacazon                               -Jardines de Hercules                    ,2,073588,FFFFFF                                    
+30T0019C5  ,C5  ,Valencina-Santiponce                    -Santa Justa                             ,2,073588,FFFFFF                                    
 30T0029C5  ,C5  ,Santa Justa                             -Benacazon                               ,2,073588,FFFFFF                                    
 30T0030C5  ,C5  ,Benacazon                               -Santa Justa                             ,2,073588,FFFFFF                                    
 30T0034C3  ,C3  ,                                        -Santa Justa                             ,3,E4242D,FFFFFF                                    
@@ -93,6 +94,8 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 31T0006T1  ,T1  ,Pelagatos                               -Cádiz                                   ,2,C4D600,FFFFFF                                    
 31T0007C1  ,C1  ,Jerez de la Frontera                    -Las Aletas                              ,2,D7001E,FFFFFF                                    
 31T0008C1  ,C1  ,Las Aletas                              -Jerez de la Frontera                    ,2,D7001E,FFFFFF                                    
+31T0009T1  ,T1  ,Río Arillo                              -Alameda Solano                          ,2,C4D600,FFFFFF                                    
+31T0010T1  ,T1  ,Alameda Solano                          -Río Arillo                              ,2,C4D600,FFFFFF                                    
 32T0001C1  ,C1  ,Málaga-Centro Alameda                   -Fuengirola                              ,2,4a8ccc,FFFFFF                                    
 32T0002C1  ,C1  ,Fuengirola                              -Málaga-Centro Alameda                   ,2,4a8ccc,FFFFFF                                    
 32T0003C2  ,C2  ,Málaga-Centro Alameda                   -Álora                                   ,2,0fcf34,FFFFFF                                    
